@@ -110,46 +110,6 @@ Place `Titanic-Dataset.csv` in the same directory as the notebooks or update the
 
 You can obtain the dataset from Kaggle or another Titanic dataset source and ensure that the filename matches the path used in the code.
 
-## Getting Started
-
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/YASHVANTH69/Elevate-Labs-Internship.git
-cd Elevate-Labs-Internship
-```
-
-### 2. Create a virtual environment
-
-```bash
-python -m venv .venv
-```
-
-Activate it on Windows:
-
-```bash
-.venv\Scripts\activate
-```
-
-Activate it on macOS or Linux:
-
-```bash
-source .venv/bin/activate
-```
-
-### 3. Install the required libraries
-
-```bash
-pip install jupyter numpy pandas matplotlib seaborn
-```
-
-### 4. Start Jupyter Notebook
-
-```bash
-jupyter notebook
-```
-
-Open `TASK 1.ipynb` first, then continue with `TASK 2.ipynb`.
 
 ## Skills Developed
 
