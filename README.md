@@ -109,6 +109,33 @@ By the end of this internship, students should be able to:
 - MAE, MSE, and R-squared evaluation
 - Regression visualization and interpretation
 
+### Task 4: Logistic Regression for Binary Classification
+
+`TASK 4.ipynb` applies logistic regression to the breast cancer diagnostic dataset:
+
+- Loading the data into a Pandas DataFrame.
+- Reviewing dataset shape, descriptive statistics, and diagnosis counts.
+- Separating benign and malignant observations for analysis.
+- Comparing feature statistics across diagnosis groups.
+- Encoding the `diagnosis` column as a binary target (`B=0`, `M=1`).
+- Removing non-feature columns from the predictor set.
+- Splitting the data into training and testing sets.
+- Standardizing features with `StandardScaler`.
+- Training a scikit-learn `LogisticRegression` model.
+- Generating predictions on the test set.
+- Evaluating performance with accuracy, a confusion matrix, and a classification report.
+
+**Key classification concepts covered:**
+
+- Binary target encoding
+- Feature selection
+- Train-test splitting
+- Feature scaling
+- Logistic regression
+- Prediction
+- Accuracy and classification metrics
+- Confusion matrix interpretation
+
 ## Project Workflow
 
 1. **Load the data** and understand the dataset structure.
@@ -133,6 +160,8 @@ By the end of this internship, students should be able to:
 - Which variables appear to be strongly associated with survival?
 - How accurately can dew point, humidity, precipitation, and time predict temperature?
 - How strongly does dew point alone relate to temperature?
+- How accurately can a logistic regression model classify benign and malignant diagnoses?
+- Which tumor features contribute most to the model's predictions?
 
 > The final README or notebook should explain findings in terms of evidence from the data, not merely report chart outputs.
 
@@ -143,6 +172,7 @@ Elevate-Labs-Internship/
 |-- TASK 1.ipynb
 |-- TASK 2.ipynb
 |-- TASK 3.ipynb
+|-- TASK 4.ipynb
 |-- 2020.csv
 |-- .gitignore
 |-- LICENSE
@@ -154,6 +184,8 @@ Elevate-Labs-Internship/
 Place `Titanic-Dataset.csv` in the same directory as the Task 1 and Task 2 notebooks, or update the `pd.read_csv()` path in those notebooks.
 
 Place `2020.csv` in the same directory as `TASK 3.ipynb`, or update the notebook's `pd.read_csv()` path.
+
+Place `data.csv` in the same directory as `TASK 4.ipynb`, or update the notebook's `pd.read_csv()` path.
 
 The datasets can be obtained from Kaggle or other suitable sources. Ensure that the filenames match the paths used in the notebook code.
 
@@ -196,7 +228,7 @@ pip install jupyter numpy pandas matplotlib seaborn scikit-learn
 jupyter notebook
 ```
 
-Open `TASK 1.ipynb`, continue with `TASK 2.ipynb`, and then open `TASK 3.ipynb`.
+Open `TASK 1.ipynb`, continue with `TASK 2.ipynb`, `TASK 3.ipynb`, and then `TASK 4.ipynb`.
 
 ## Skills Developed
 
@@ -210,6 +242,10 @@ Open `TASK 1.ipynb`, continue with `TASK 2.ipynb`, and then open `TASK 3.ipynb`.
 - Linear regression modeling
 - Model training and evaluation
 - Time-based data aggregation
+- Binary classification
+- Logistic regression
+- Feature scaling
+- Classification metrics
 
 ## Contributing
 
