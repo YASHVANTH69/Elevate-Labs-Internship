@@ -136,34 +136,7 @@ By the end of this internship, students should be able to:
 - Accuracy and classification metrics
 - Confusion matrix interpretation
 
-## Project Workflow
 
-1. **Load the data** and understand the dataset structure.
-2. **Inspect the data** using `head()`, `info()`, `describe()`, and shape attributes.
-3. **Check data quality** for missing values and duplicate records.
-4. **Clean and preprocess** columns that contain null or inconsistent values.
-5. **Create features** that help reveal useful patterns.
-6. **Explore variables** with summary statistics and grouped analysis.
-7. **Visualize patterns** using appropriate Matplotlib and Seaborn charts.
-8. **Prepare time-based features** and aggregate records for modeling.
-9. **Split data**, train a regression model, and generate predictions.
-10. **Evaluate model performance** using MAE, MSE, and R-squared.
-11. **Interpret results** and turn observations into actionable insights.
-12. **Document findings** clearly in the notebooks.
-
-## Example Insights to Investigate
-
-- Did passenger class affect survival chances?
-- How did survival rates differ by sex?
-- Did age or fare help explain survival patterns?
-- Did passengers traveling with family or shared tickets behave differently?
-- Which variables appear to be strongly associated with survival?
-- How accurately can dew point, humidity, precipitation, and time predict temperature?
-- How strongly does dew point alone relate to temperature?
-- How accurately can a logistic regression model classify benign and malignant diagnoses?
-- Which tumor features contribute most to the model's predictions?
-
-> The final README or notebook should explain findings in terms of evidence from the data, not merely report chart outputs.
 
 ## Repository Structure
 
